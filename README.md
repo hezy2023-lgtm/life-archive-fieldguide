@@ -1,10 +1,9 @@
 # 人生存档 · 设计工作台
 
-这是公开展示的产品策划网站，不是私有 iOS App 代码仓库。
+这个独立仓库维护公开产品策划。当前版本为 **R03（2026-12-09）**，优先评审角色沉浸型今日首页与原创 Game UI Kit。
 
-- index.html：原图鉴与 R02 现行基线、UI 台账。
-- guide-offline.html：同步更新的单文件离线图鉴。
-- app/：原手机版 PWA 历史原型（本地浏览器存档，换域名须自行导出/导入）。
-- baseline-r02.md：公开可维护的现行策划源文档。
-
-后续每次页面讨论按 LA/UI 编号与版本更新，保留历史方案，更新在线与离线两份页面及索引。只有具有 GitHub 仓库写权限的用户可以修改正式站点；访问者可查看页面，原型与札记的本地操作不修改发布内容。不要上传真实人生档案、密钥、私有 App 源码、日志或私人照片。
+- [现行产品基线](https://hezy2023-lgtm.github.io/life-archive-fieldguide/#baseline)、[26 项需求](https://hezy2023-lgtm.github.io/life-archive-fieldguide/#requirements)、[20 组 UI 专题](https://hezy2023-lgtm.github.io/life-archive-fieldguide/#ui-workbench)、[UI-01 首页](https://hezy2023-lgtm.github.io/life-archive-fieldguide/#ui-workbench/UI-01)。
+- [R03 策划增量与决策日志](baseline-r03.md) 和 [R02 原始基线](baseline-r02.md) 共同保留稳定 LA/UI 编号。冲突按最新负责人确认的决策处理。
+- [在线图鉴](index.html) 与 [单文件离线图鉴](guide-offline.html) 同步维护。[手机版 PWA](app/index.html) 保留历史交互与本地存档。
+- 负责人在任一协作入口确认的变化直接回写对应需求、页面及决策日志。更新前复核关联页面及规则；每次区分产品决策、设计提案、试验与实际验证范围。页面视觉微调可仅记在对应专题或组件规范。
+- 发布前审阅公开文字。私人素材、真实档案、密钥、私有工程及内部日志均在公开内容之外。
