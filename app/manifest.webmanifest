@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "人生存档 · 冒险手记",
+  "short_name": "人生存档",
+  "lang": "zh-CN",
+  "description": "记下真实的行动，回看自己的成长与人生章节。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f7fb",
+  "theme_color": "#f8f7fb",
+  "icons": [
+    {"src":"./assets/icon192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./assets/icon512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}

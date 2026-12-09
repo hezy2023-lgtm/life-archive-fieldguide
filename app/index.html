@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#f8f7fb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="人生存档">
+  <meta name="description" content="从真实的一天出发，记行动、开章节、收集成长印记，翻阅属于自己的人生编年史。">
+  <title>人生存档 · 冒险手记</title>
+  <link rel="manifest" crossorigin="use-credentials" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/mark.svg">
+  <link rel="apple-touch-icon" href="./assets/icon192.png">
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./home.css">
+  <link rel="stylesheet" href="./journal.css">
+  <link rel="stylesheet" href="./growth.css">
+  <link rel="stylesheet" href="./world.css">
+  <script defer src="./model.js"></script>
+  <script defer src="./home.js"></script>
+  <script defer src="./journal.js"></script>
+  <script defer src="./world.js"></script>
+  <script defer src="./growth.js"></script>
+  <script defer src="./shell.js"></script>
+</head>
+<body>
+<div id="phone">
+  <div id="device-status" aria-hidden="true">
+    <span id="device-clock"></span>
+    <svg class="device-reception" width="17" height="12" viewBox="0 0 17 12" fill="currentColor">
+      <rect x="0" y="8" width="3" height="4" rx=".7"/><rect x="4.5" y="6" width="3" height="6" rx=".7"/><rect x="9" y="3" width="3" height="9" rx=".7"/><rect x="13.5" y=".5" width="3" height="11.5" rx=".7"/>
+    </svg>
+    <svg class="device-wireless" width="15" height="13" viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M1.5 4.6a10.4 10.4 0 0 1 13 0M4 7.4a6.2 6.2 0 0 1 8 0m-5.4 2.7a2.4 2.4 0 0 1 2.8 0"/><circle cx="8" cy="12" r=".9" fill="currentColor" stroke="none"/>
+    </svg>
+    <svg class="device-battery" width="23" height="12" viewBox="0 0 25 13" fill="currentColor">
+      <rect x=".75" y=".75" width="21" height="11.5" rx="3" stroke="currentColor" fill="none" opacity=".58"/><rect x="2.5" y="2.5" width="16.5" height="8" rx="1.5"/><path d="M23 4.5q2 .3 2 2t-2 2z" opacity=".58"/>
+    </svg>
+  </div>
+  <header id="mast">
+    <button class="round-btn" id="app-back" aria-label="返回上一页" hidden></button>
+    <button id="app-brand" type="button" aria-label="人生存档，返回今日"><img src="./assets/mark.svg" width="29" height="29" alt=""><b>人生存档</b></button>
+    <div class="mast-right"><button id="sample-tag" hidden title="切回自己的档案">示例存档</button><button class="round-btn" id="me" type="button" aria-label="我的设置"></button></div>
+  </header>
+  <main id="app-scroll" tabindex="-1"><div id="screen"></div></main>
+  <nav id="dock" aria-label="手机应用底部导航"></nav>
+  <div id="device-gesture" aria-hidden="true"></div>
+</div>
+<dialog id="popup">
+  <form method="dialog"><div class="dialog-head"><h2 id="dialog-title"></h2><button value="cancel" aria-label="关闭弹窗" class="round-btn">×</button></div><p id="dialog-message"></p><div class="dialog-actions"><button value="cancel" class="app-btn secondary" id="dialog-cancel">取消</button><button value="ok" class="app-btn" id="dialog-ok">确定</button></div></form>
+</dialog>
+<dialog id="transfer" aria-labelledby="transfer-title">
+  <div class="dialog-head"><h2 id="transfer-title"></h2><button type="button" id="transfer-close" class="round-btn" aria-label="关闭备份面板">×</button></div>
+  <p id="transfer-hint"></p><label class="field">备份文本<textarea id="transfer-text" rows="5" spellcheck="false"></textarea></label>
+  <p id="transfer-alert" role="status"></p><div class="dialog-actions">
+    <a id="transfer-download" class="app-btn" download>下载 JSON 文件</a><button type="button" id="transfer-copy" class="app-btn secondary">复制文本</button>
+    <button type="button" id="transfer-choose" class="app-btn secondary">选择文件</button><button type="button" id="transfer-paste" class="app-btn">使用粘贴的备份</button>
+  </div></dialog>
+<input type="file" id="import-file" accept=".json,application/json" hidden>
+<div id="status-bubble" role="status" aria-live="polite"></div>
+<noscript>请在浏览器中启用 JavaScript，以使用人生存档。</noscript>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a671409adf4a44b6',t:'MTc5Njc5MDM5NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a671409adf4a44b6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
